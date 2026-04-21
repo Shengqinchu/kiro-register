@@ -1,0 +1,23 @@
+{
+  "name": "kiro-register",
+  "version": "1.0.0",
+  "description": "AWS Builder ID 自动注册机 - Hotmail/Outlook 批量注册，支持 Graph API 自动收验证码",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "register": "tsx index.ts",
+    "register:batch": "tsx index.ts --batch",
+    "install-browser": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "undici": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.6",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "author": "",
+  "license": "MIT"
+}
